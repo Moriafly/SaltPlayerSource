@@ -223,8 +223,8 @@
     <string name="terms_of_use">Syarat Penggunaan Perangkat Lunak</string>
     <string name="immersion_mode">Mode Imersi</string>
     <string name="channel">Kanal</string>
-    <string name="player_theme_dark">✨Aliran Gelap✨</string>
-    <string name="player_theme_light">🍉Aliran Terang🍨 (2021 💕 Kenangan Musim Panas)</string>
+    <string name="player_theme_dark">✨Tema Gelap✨</string>
+    <string name="player_theme_light">🍉Tema Terang🍨 (2021 💕 Kenangan Musim Panas)</string>
     <string name="close">Tutup</string>
     <string name="immersion_mode_explain">Sembunyikan bilah status agar layar pemutaran hanya menampilkan sampul album, lirik, dan tombol kontrol dasar. Mode ini juga dapat diaktifkan atau dinonaktifkan dengan menahan tombol Putar/Jeda pada layar pemutaran</string>
     <string name="delete_s_forever">Apakah Anda ingin menghapus %s secara permanen?</string>
