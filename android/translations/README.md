@@ -1,6 +1,6 @@
 # 帮助椒盐音乐翻译 Help us to translate Salt Player
 
-Select Language: [Русский](https://github.com/Moriafly/SaltPlayerSource/tree/main/translations/README-RU.md)
+Select Language: [Русский](README-RU.md)
 
 可以提交 PR 翻译哦  Submit pr translation
 
@@ -47,5 +47,7 @@ Français (French, fr) : Mathias Zhang
 - 长文本翻译时省略结尾句号
 - 请勿更改 XML 中的字段顺序
 - 翻译的版权由仓库所有者和翻译人员共同持有
+- 提交翻译即表示同意按照本仓库的 [MITNC-1.0](../../LICENSE) 许可协议授权所提交的内容。<br>
+  By submitting a translation, you agree to license it under [MITNC-1.0](../../LICENSE).
 
 [更多参考](https://sakawish.github.io/open-source/salt-ui/tdts/)

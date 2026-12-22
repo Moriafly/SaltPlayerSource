@@ -42,7 +42,7 @@ Salt Player *for Android* को Android 6.0 या उससे ऊपर क�
 
 ## स्थानीयकरण अनुकूलन
 
-विवरण के लिए, [Translations](translations) दस्तावेज़ देखें।
+अनुवाद में योगदान देने के लिए [Android](android/translations/README.md) या [Windows](windows/translations/README.md) के दिशानिर्देश देखें।
 
 ## सिस्टम अनुकूलन
 
@@ -73,6 +73,8 @@ Salt Player *for Android* को Android 6.0 या उससे ऊपर क�
 </a>
 
 ## कानूनी जानकारी
+
+[MITNC-1.0](LICENSE) लाइसेंस इस रिपॉजिटरी की केवल उस सामग्री पर लागू होता है जिसे हम इसकी शर्तों के तहत लाइसेंस देने के लिए अधिकृत हैं। यह लाइसेंस Salt Player ऐप पर लागू नहीं होता है।
 
 **Android** Google LLC का ट्रेडमार्क है।
 

@@ -1,6 +1,6 @@
 # Помогите локализировать Salt Player
 
-Select Language: [简体中文](https://github.com/Moriafly/SaltPlayerSource/tree/main/translations/README.md)
+Select Language: [简体中文](README.md)
 
 Вы можете помочь с переводом для этого просто переводите строки и отправьте нам.
 
@@ -47,5 +47,7 @@ Select Language: [简体中文](https://github.com/Moriafly/SaltPlayerSource/tre
 - Добавляйте точку при переводе длинного текста
 
 - Авторские права на перевод принадлежат разработчику и переводчику программного обеспечения
+
+- Отправляя перевод, вы соглашаетесь предоставить его на условиях лицензии [MITNC-1.0](../../LICENSE).
 
 [Дополнительная информация](https://sakawish.github.io/open-source/salt-ui/tdts/)

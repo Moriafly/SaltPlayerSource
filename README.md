@@ -45,7 +45,7 @@ For example, the APK filename 10.5.0.2-release-2024091902-moriafly-arm64-v8a has
 
 ## Localization Adaptation
 
-For details, see the [Translations](translations) documentation.
+To contribute a translation, see the guidelines for [Android](android/translations/README.md) or [Windows](windows/translations/README.md).
 
 ## System Adaptation
 
@@ -76,6 +76,8 @@ For details, see the [Translations](translations) documentation.
 </a>
 
 ## Legal Information
+
+The [MITNC-1.0](LICENSE) license applies only to content in this repository that we have the right to license under its terms. It does not apply to the Salt Player app itself.
 
 **Android** is a trademark of Google LLC.
 

@@ -41,7 +41,7 @@ Lihat [Salt UI](https://github.com/Moriafly/SaltUI)
 
 ## Penyesuaian Bahasa
 
-Lihat lebih lanjut di [Translations](https://github.com/Moriafly/SaltPlayerSource/tree/main/translations)
+Untuk ikut menerjemahkan, lihat panduan untuk [Android](android/translations/README.md) atau [Windows](windows/translations/README-id.md).
 
 ## Kompatibilitas Sistem
 
@@ -71,6 +71,8 @@ Lihat lebih lanjut di [Translations](https://github.com/Moriafly/SaltPlayerSourc
 </a>
 
 ## Informasi Hukum
+
+Lisensi [MITNC-1.0](LICENSE) hanya berlaku untuk konten di repositori ini yang berhak kami lisensikan berdasarkan ketentuan tersebut. Lisensi ini tidak berlaku untuk aplikasi Salt Player itu sendiri.
 
 Android adalah merek dagang dari Google LLC
 

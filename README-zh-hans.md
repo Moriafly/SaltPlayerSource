@@ -1,6 +1,6 @@
 # Salt Player 数十万用户选择的本地音乐播放器
 
-Select Language: [Русский](https://github.com/Moriafly/SaltPlayerSource/tree/main/README-RU.md)，[Indonesia](https://github.com/Moriafly/SaltPlayerSource/tree/main/README-ID.md)
+Select Language: [Русский](README-ru.md)，[Indonesia](README-id.md)
 
 Salt Player（椒盐音乐）是一款本地音乐播放软件，本仓库用来发布新版本、收集反馈和发布通知
 
@@ -44,7 +44,7 @@ Salt Player *for Android* 需要 Android 6.0 及以上系统，支持 arm64-v8a 
 
 ## 本地化适配
 
-详见 [Translations](https://github.com/Moriafly/SaltPlayerSource/tree/main/translations) 说明文件
+参与翻译请参阅 [Android](android/translations/README.md) 或 [Windows](windows/translations/README.md) 翻译指南。
 
 ## 系统适配
 
@@ -86,6 +86,8 @@ Salt Player *for Android* 需要 Android 6.0 及以上系统，支持 arm64-v8a 
 </a>
 
 ## 法律信息
+
+本仓库采用 [MITNC-1.0](LICENSE) 许可协议。该协议仅适用于本仓库中有权按此协议授权的内容，不适用于 Salt Player 应用程序本身。
 
 **Android** 是 Google LLC 的商标
 
